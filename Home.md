@@ -83,6 +83,9 @@ cargo run --release -- cosmo-compare --format json --out cosmo_compare.json
 # Run GW170817 standard siren Hubble-tension Bayesian evidence (B_{SH0ES/Planck}, Hellinger, KL) & N-event VLBI/GW forecast
 cargo run --release -- siren-audit --format json --out siren_audit.json
 
+# Run JWST NIRSpec/MIRI WASP-39b leave-one-molecule-out Bayesian evidence (CO2, H2O, SO2, CO) & photochemical disequilibrium audit
+cargo run --release -- exo-audit --format json --out exo_audit.json
+
 # Generate deterministic cross-domain SHA-256 verification digest across all 12 modules
 cargo run --release -- digest --format json --out validation/cosmoforge_studio_validation_summary.json
 cargo run --release -- digest --format csv --out validation/cosmoforge_digest.csv
@@ -96,7 +99,7 @@ See the full CLI reference and interactive hotkeys (`Ctrl+K`, `H`, `B`, `Z`, `F1
 
 - **User Guide & Hotkeys**: [`docs/USER_GUIDE.md`](docs/USER_GUIDE.md)
 - **Scientific & Numerical Methods**: [`docs/SCIENTIFIC_METHODS.md`](docs/SCIENTIFIC_METHODS.md)
-- **Headless Validation Report**: [`validation/README.md`](validation/README.md) (`35 passed; 0 failed` under `cargo test --release` — 10 unit + 13 module validation + 12 integration tests; `#![forbid(unsafe_code)]`; `0` production `.unwrap()` calls)
+- **Headless Validation Report**: [`validation/README.md`](validation/README.md) (`36 passed; 0 failed` under `cargo test --release` — 11 unit + 13 module validation + 12 integration tests; `#![forbid(unsafe_code)]`; `0` production `.unwrap()` calls)
 - **Software Preprint Archive**: [`Preprints/README.md`](Preprints/README.md) (`APP-PREPRINT-26`)
 - **CRV Science Apps Hub**: [https://crvscience.com/apps](https://crvscience.com/apps)
 
